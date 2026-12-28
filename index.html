@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdelrahman Shaheen — Full-Stack .NET &amp; Angular Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Abdelrahman Shaheen, Mid-Level Full-Stack .NET & Angular Developer with 3+ years of experience building scalable enterprise, B2B, and government web platforms."
+  />
+  <meta property="og:title" content="Abdelrahman Shaheen — Full-Stack .NET & Angular Engineer" />
+  <meta
+    property="og:description"
+    content="Mid-Level Full-Stack .NET Developer specializing in .NET 10, ASP.NET Core, Angular, Clean Architecture, and Event-Driven systems."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    // Prevent theme flash on initial load
+    (function () {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Abdelrahman Shaheen Home">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-name">Abdelrahman Shaheen</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#training">Training</a>
+        <a href="#recommendations">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" x2="6" y1="6" y2="18"></line>
+            <line x1="6" x2="18" y1="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#training">Training</a>
+        <a href="#recommendations">Recommendations</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Amman, Jordan · Full-Stack .NET &amp; Angular</span>
+          </div>
+
+          <h1 class="hero-title">
+            Abdelrahman Shaheen
+            <span class="hero-subtitle">Mid-Level Full-Stack .NET Engineer</span>
+          </h1>
+
+          <p class="hero-description">
+            Full-Stack Software Engineer with <strong>3+ years of experience</strong> architecting scalable,
+            secure web applications for enterprise, B2B, and government platforms. Specializing in
+            <strong>.NET 10</strong>, <strong>ASP.NET Core</strong>, and <strong>Angular (v21)</strong> with
+            Clean Architecture, Microservices, and Event-Driven systems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              Get in Touch
+            </a>
+            <a
+              href="mailto:a.shaheen20001@gmail.com?subject=Resume%20Request%20-%20Abdelrahman%20Shaheen"
+              class="btn btn-secondary"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              Request CV via Email
+            </a>
+          </div>
+
+          <div class="social-row" aria-label="Social profiles">
+            <a
+              href="https://github.com/abdarahman-shaheen"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <i class="devicon-github-original" aria-hidden="true"></i>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/abdelrahmanshaheen/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <i class="devicon-linkedin-plain colored" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:a.shaheen20001@gmail.com" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <img
+              src="./assets/profile.jpg"
+              alt="Portrait of Abdelrahman Shaheen, Full-Stack .NET Software Engineer"
+              width="420"
+              height="520"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact Highlights Strip -->
+      <div class="container">
+        <div class="metrics-strip reveal">
+          <div class="metric-item">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="metric-value">3+ yrs</span>
+              <span class="metric-label">Full-Stack Engineering</span>
+            </div>
+          </div>
+
+          <div class="metric-item">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <span class="metric-value">30%</span>
+              <span class="metric-label">Faster API Response</span>
+            </div>
+          </div>
+
+          <div class="metric-item">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="metric-value">85%+</span>
+              <span class="metric-label">Unit Test Coverage</span>
+            </div>
+          </div>
+
+          <a href="#recommendations" class="metric-item metric-link">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <span class="metric-value">17</span>
+              <span class="metric-label">LinkedIn Recommendations</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+            Career
+          </p>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-lead">
+            Delivering high-availability government, fleet mobility, and B2B logistics platforms.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Optimum Partners -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker is-current" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Mid-Level Full-Stack Developer</h3>
+                  <p class="timeline-company">Optimum Partners Global · Ministry of Foreign Affairs, Saudi Arabia</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="date-badge is-current">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                      <line x1="16" x2="16" y1="2" y2="6"></line>
+                      <line x1="8" x2="8" y1="2" y2="6"></line>
+                      <line x1="3" x2="21" y1="10" y2="10"></line>
+                    </svg>
+                    02/2026 – Present
+                  </span>
+                  <span class="location-text">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Amman, Jordan · Hybrid
+                  </span>
+                </div>
+              </div>
+              <ul class="bullet-list">
+                <li>Build and integrate responsive portal interfaces for the Ministry of Foreign Affairs (Saudi Arabia) using Angular 21, HTML5, CSS3, and JavaScript.</li>
+                <li>Develop and maintain backend services and RESTful APIs across multiple government platforms with ASP.NET Core 10, Entity Framework Core, and SQL Server using Clean Architecture and OOP.</li>
+                <li>Implement security, compliance, and real-time monitoring capabilities including alerts, SLA dashboards, and threat intelligence integrations.</li>
+                <li>Contribute to SSO integration, payment gateway implementation, and multi-project deployment strategies while collaborating in Agile code reviews, unit testing, and CI pipelines.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>.NET 10</span>
+                <span class="tag"><i class="devicon-angular-plain colored" aria-hidden="true"></i>Angular 21</span>
+                <span class="tag"><i class="devicon-microsoftsqlserver-plain colored" aria-hidden="true"></i>SQL Server</span>
+                <span class="tag">EF Core</span>
+                <span class="tag">OIDC / SSO</span>
+                <span class="tag">Clean Architecture</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Acacus Group -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Software Engineer (.NET Core)</h3>
+                  <p class="timeline-company">Acacus Group</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="date-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                      <line x1="16" x2="16" y1="2" y2="6"></line>
+                      <line x1="8" x2="8" y1="2" y2="6"></line>
+                      <line x1="3" x2="21" y1="10" y2="10"></line>
+                    </svg>
+                    12/2025 – 02/2026
+                  </span>
+                  <span class="location-text">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Amman, Jordan
+                  </span>
+                </div>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed and maintained backend services and Web APIs for AI-powered fleet management and mobility solutions using microservices, Clean Architecture, .NET, ASP.NET MVC, Entity Framework, and SQL Server.</li>
+                <li>Implemented frontend features and integrated real-time vehicle tracking and intelligent dispatch workflows with HTML5, CSS3, JavaScript, jQuery, and AJAX.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>.NET / MVC</span>
+                <span class="tag"><i class="devicon-azure-plain colored" aria-hidden="true"></i>Azure</span>
+                <span class="tag"><i class="devicon-microsoftsqlserver-plain colored" aria-hidden="true"></i>SQL Server</span>
+                <span class="tag"><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</span>
+                <span class="tag">Microservices</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- INCUBE FZCO -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Full-Stack Developer</h3>
+                  <p class="timeline-company">INCUBE FZCO · SONIC &amp; WAVE Supply-Chain Platforms</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="date-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                      <line x1="16" x2="16" y1="2" y2="6"></line>
+                      <line x1="8" x2="8" y1="2" y2="6"></line>
+                      <line x1="3" x2="21" y1="10" y2="10"></line>
+                    </svg>
+                    12/2023 – 12/2025
+                  </span>
+                  <span class="location-text">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Amman, Jordan
+                  </span>
+                </div>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed 10+ B2B modules covering traceability, warehouse management, route planning, and delivery tracking.</li>
+                <li>Built and optimized 25+ RESTful API endpoints with .NET Core, Entity Framework Core, and Dapper—cutting average response times by 30%.</li>
+                <li>Designed 15+ reusable Angular components, reducing new-view development time by 20%.</li>
+                <li>Applied SOLID principles and Clean Architecture to achieve 85% unit-test coverage and shipped zero-downtime releases across bi-weekly Agile sprints.</li>
+              </ul>
+              <div class="tag-list">
+                <span class="tag"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>.NET Core</span>
+                <span class="tag"><i class="devicon-angular-plain colored" aria-hidden="true"></i>Angular</span>
+                <span class="tag"><i class="devicon-csharp-plain colored" aria-hidden="true"></i>C#</span>
+                <span class="tag">Dapper &amp; EF Core</span>
+                <span class="tag">SOLID</span>
+                <span class="tag">Unit Testing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <p class="section-eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"></path>
+              </svg>
+              Selected Work
+            </p>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-lead">
+              Production-oriented backend architectures, cloud-native messaging, and full-stack web apps.
+            </p>
+          </div>
+          <a
+            href="https://github.com/abdarahman-shaheen"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            <i class="devicon-github-original" aria-hidden="true"></i>
+            View all on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <!-- CPaaS Notification Engine -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-type">Event-Driven · Cloud</span>
+              <a
+                href="https://github.com/abdarahman-shaheen/javna-notification-engine"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View CPaaS Notification Engine repository on GitHub"
+              >
+                <i class="devicon-github-original" aria-hidden="true"></i>
+                Source Code
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">CPaaS Notification Engine</h3>
+            <p class="project-desc">
+              Event-driven notification platform supporting SMS, WhatsApp, and Viber dispatch with media
+              attachments, asynchronous Azure Service Bus &amp; Azure Functions processing, Dead-Letter
+              Queue monitoring, and Cosmos DB delivery receipt logging.
+            </p>
+            <div class="tag-list">
+              <span class="tag"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>.NET 9</span>
+              <span class="tag"><i class="devicon-azure-plain colored" aria-hidden="true"></i>Azure Service Bus</span>
+              <span class="tag"><i class="devicon-cosmosdb-plain colored" aria-hidden="true"></i>Cosmos DB</span>
+              <span class="tag"><i class="devicon-docker-plain colored" aria-hidden="true"></i>Docker Compose</span>
+              <span class="tag">MediatR (CQRS)</span>
+              <span class="tag">Clean Architecture</span>
+            </div>
+          </article>
+
+          <!-- Library Management System -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-type">REST API · .NET 10</span>
+              <a
+                href="https://github.com/abdarahman-shaheen/Library-Management-System"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Library Management System repository on GitHub"
+              >
+                <i class="devicon-github-original" aria-hidden="true"></i>
+                Source Code
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Library Management System</h3>
+            <p class="project-desc">
+              A .NET 10 Minimal API for managing books, authors, borrowers, and loans built with Clean
+              Architecture, CQRS, Entity Framework Core, SQL Server, JWT authentication with refresh
+              tokens, FluentValidation, and Repository/Unit of Work patterns.
+            </p>
+            <div class="tag-list">
+              <span class="tag"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>.NET 10</span>
+              <span class="tag"><i class="devicon-microsoftsqlserver-plain colored" aria-hidden="true"></i>SQL Server</span>
+              <span class="tag"><i class="devicon-swagger-plain colored" aria-hidden="true"></i>OpenAPI</span>
+              <span class="tag">Minimal APIs</span>
+              <span class="tag">CQRS</span>
+              <span class="tag">JWT Auth</span>
+            </div>
+          </article>
+
+          <!-- Fit and Fuel -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-type">Full-Stack · Real-Time</span>
+              <a
+                href="https://www.linkedin.com/feed/update/urn:li:activity:7128439676964646912/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Fit and Fuel showcase on LinkedIn"
+              >
+                <i class="devicon-linkedin-plain colored" aria-hidden="true"></i>
+                Showcase
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Fit and Fuel</h3>
+            <p class="project-desc">
+              Nutrition and fitness management platform serving 100+ beta users to connect with certified
+              nutritionists, track meals and routines, and engage in real-time chat powered by SignalR.
+            </p>
+            <div class="tag-list">
+              <span class="tag"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>ASP.NET Core MVC</span>
+              <span class="tag"><i class="devicon-microsoftsqlserver-plain colored" aria-hidden="true"></i>SQL Server</span>
+              <span class="tag"><i class="devicon-azure-plain colored" aria-hidden="true"></i>Azure</span>
+              <span class="tag">SignalR</span>
+              <span class="tag">EF Core</span>
+              <span class="tag">Identity</span>
+            </div>
+          </article>
+
+          <!-- Trendify -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-type">Full-Stack · E-Commerce</span>
+              <a
+                href="https://www.linkedin.com/feed/update/urn:li:activity:7117564346116755458/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Trendify showcase on LinkedIn"
+              >
+                <i class="devicon-linkedin-plain colored" aria-hidden="true"></i>
+                Showcase
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-title">Trendify</h3>
+            <p class="project-desc">
+              Full-stack electronics &amp; accessories e-commerce web application built for a seamless
+              shopping experience—featuring catalog browsing, user authentication, cart workflows, and Azure hosting.
+            </p>
+            <div class="tag-list">
+              <span class="tag"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>ASP.NET Core MVC</span>
+              <span class="tag"><i class="devicon-microsoftsqlserver-plain colored" aria-hidden="true"></i>SQL Server</span>
+              <span class="tag"><i class="devicon-bootstrap-plain colored" aria-hidden="true"></i>Bootstrap</span>
+              <span class="tag"><i class="devicon-azure-plain colored" aria-hidden="true"></i>Azure</span>
+              <span class="tag">EF Core</span>
+              <span class="tag">Identity</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            Capabilities
+          </p>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-lead">
+            Structured across backend APIs, modern Angular UIs, data systems, cloud infrastructure, and production observability.
+          </p>
+        </div>
+
+        <div class="skills-matrix reveal">
+          <!-- Backend -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                  <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                  <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-heading">Backend</h3>
+                <p class="skill-sub">APIs, Services &amp; .NET</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-core"><i class="devicon-csharp-plain colored" aria-hidden="true"></i>C#</span>
+              <span class="tag tag-core"><i class="devicon-dotnetcore-plain colored" aria-hidden="true"></i>.NET 10</span>
+              <span class="tag tag-core"><i class="devicon-dot-net-plain colored" aria-hidden="true"></i>ASP.NET Core</span>
+              <span class="tag tag-core">Web API</span>
+              <span class="tag">Minimal APIs</span>
+              <span class="tag">MVC</span>
+              <span class="tag">EF Core</span>
+              <span class="tag">Dapper</span>
+              <span class="tag">LINQ</span>
+              <span class="tag">Identity</span>
+              <span class="tag">SignalR</span>
+              <span class="tag">CQRS &amp; MediatR</span>
+              <span class="tag"><i class="devicon-blazor-original colored" aria-hidden="true"></i>Blazor</span>
+              <span class="tag">Razor Pages</span>
+              <span class="tag">FluentValidation</span>
+              <span class="tag">Result Pattern</span>
+              <span class="tag">Hangfire &amp; Quartz</span>
+              <span class="tag">ADO.NET &amp; WCF</span>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-heading">Frontend</h3>
+                <p class="skill-sub">SPA &amp; UI Engineering</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-core"><i class="devicon-angular-plain colored" aria-hidden="true"></i>Angular (v21)</span>
+              <span class="tag tag-core"><i class="devicon-typescript-plain colored" aria-hidden="true"></i>TypeScript</span>
+              <span class="tag"><i class="devicon-rxjs-plain colored" aria-hidden="true"></i>RxJS</span>
+              <span class="tag"><i class="devicon-ngrx-plain colored" aria-hidden="true"></i>NgRx</span>
+              <span class="tag"><i class="devicon-angularmaterial-plain colored" aria-hidden="true"></i>Angular Material</span>
+              <span class="tag"><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</span>
+              <span class="tag"><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML5</span>
+              <span class="tag"><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS3</span>
+              <span class="tag"><i class="devicon-bootstrap-plain colored" aria-hidden="true"></i>Bootstrap</span>
+              <span class="tag"><i class="devicon-jquery-plain colored" aria-hidden="true"></i>jQuery</span>
+              <span class="tag">AJAX</span>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-heading">Databases</h3>
+                <p class="skill-sub">SQL, NoSQL &amp; Caching</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-core"><i class="devicon-microsoftsqlserver-plain colored" aria-hidden="true"></i>Microsoft SQL Server</span>
+              <span class="tag"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i>PostgreSQL</span>
+              <span class="tag"><i class="devicon-redis-plain colored" aria-hidden="true"></i>Redis</span>
+              <span class="tag"><i class="devicon-cosmosdb-plain colored" aria-hidden="true"></i>Azure Cosmos DB</span>
+            </div>
+          </div>
+
+          <!-- Architecture -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-heading">Architecture</h3>
+                <p class="skill-sub">Design &amp; Quality</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-core">Clean Architecture</span>
+              <span class="tag">Modular Monolith</span>
+              <span class="tag">Event-Driven</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">SOLID</span>
+              <span class="tag">Design Patterns</span>
+              <span class="tag">Domain Events</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Unit Testing (xUnit)</span>
+              <span class="tag">Agile / Scrum</span>
+              <span class="tag">AI Dev Tools</span>
+            </div>
+          </div>
+
+          <!-- Cloud & DevOps -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-heading">Cloud &amp; DevOps</h3>
+                <p class="skill-sub">Azure, Containers &amp; CI</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-core"><i class="devicon-azure-plain colored" aria-hidden="true"></i>Microsoft Azure</span>
+              <span class="tag">Azure Functions</span>
+              <span class="tag">Azure Service Bus</span>
+              <span class="tag">Azure Blob Storage</span>
+              <span class="tag"><i class="devicon-azuredevops-plain colored" aria-hidden="true"></i>Azure DevOps</span>
+              <span class="tag tag-core"><i class="devicon-docker-plain colored" aria-hidden="true"></i>Docker</span>
+              <span class="tag"><i class="devicon-githubactions-plain colored" aria-hidden="true"></i>CI/CD</span>
+              <span class="tag"><i class="devicon-git-plain colored" aria-hidden="true"></i>Git</span>
+              <span class="tag"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</span>
+              <span class="tag"><i class="devicon-swagger-plain colored" aria-hidden="true"></i>Swagger / OpenAPI</span>
+              <span class="tag">Scalar</span>
+              <span class="tag"><i class="devicon-postman-plain colored" aria-hidden="true"></i>Postman</span>
+              <span class="tag"><i class="devicon-jira-plain colored" aria-hidden="true"></i>Jira</span>
+              <span class="tag">DevExpress</span>
+            </div>
+          </div>
+
+          <!-- Security & Observability -->
+          <div class="skill-row">
+            <div class="skill-category">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-heading">Security &amp; Observability</h3>
+                <p class="skill-sub">Auth, Logging &amp; Metrics</p>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag tag-core"><i class="devicon-oauth-plain" aria-hidden="true"></i>OAuth 2.0 / OIDC</span>
+              <span class="tag">JWT</span>
+              <span class="tag">SSO</span>
+              <span class="tag">Claims-Based Security</span>
+              <span class="tag">Serilog &amp; Seq</span>
+              <span class="tag"><i class="devicon-opentelemetry-plain colored" aria-hidden="true"></i>OpenTelemetry</span>
+              <span class="tag"><i class="devicon-prometheus-original colored" aria-hidden="true"></i>Prometheus</span>
+              <span class="tag"><i class="devicon-grafana-plain colored" aria-hidden="true"></i>Grafana</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            Academic Background
+          </p>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <article class="card education-banner reveal">
+          <div class="education-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <div class="education-body">
+            <div class="education-top">
+              <div>
+                <h3 class="edu-title">Bachelor of Software Engineering</h3>
+                <p class="edu-org">The Hashemite University · Jordan</p>
+              </div>
+              <span class="date-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect>
+                  <line x1="16" x2="16" y1="2" y2="6"></line>
+                  <line x1="8" x2="8" y1="2" y2="6"></line>
+                  <line x1="3" x2="21" y1="10" y2="10"></line>
+                </svg>
+                2019 – 2023
+              </span>
+            </div>
+            <p class="edu-note">
+              Graduated with a <strong>Very Good</strong> rating. Active volunteer for 4 years with
+              <strong>Etihad-IT</strong> (ITHU student team), organizing technical events and supporting
+              the university developer community.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Training & Certifications Section -->
+    <section class="section section-alt" id="training">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="6"></circle>
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+            </svg>
+            Continuous Learning
+          </p>
+          <h2 class="section-title">Training &amp; Certifications</h2>
+          <p class="section-lead">
+            Accredited programs focused on production .NET architecture, API engineering, and full-stack delivery.
+          </p>
+        </div>
+
+        <div class="training-grid">
+          <article class="card training-card reveal">
+            <div class="edu-top">
+              <span class="project-type">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+                Certification
+              </span>
+              <span class="date-badge">May 2026</span>
+            </div>
+            <h3 class="edu-title">Mastering ASP.NET Core: Concepts to Production-Ready APIs</h3>
+            <p class="edu-org">Metigator (Issam Abdelnabi)</p>
+            <ul class="bullet-list compact">
+              <li>Advanced Web API engineering: API versioning, Minimal APIs, MediatR, CQRS, DDD, and Result Pattern.</li>
+              <li>Multi-level caching with HybridCache &amp; Redis, EF Core/Dapper optimization, and RFC 7807 error handling.</li>
+              <li>JWT, OAuth 2.0, OIDC, BFF architecture, Blazor/SignalR, Docker Compose, GitHub Actions, and observability (Serilog, Seq, OpenTelemetry, Prometheus, Grafana).</li>
+            </ul>
+            <div class="card-footer-link">
+              <a
+                href="https://drive.google.com/file/d/1GWQD5X5D3nzCnkZkZ_4IWspRs3McGsUa/view?usp=drivesdk"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                View Credential
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="card training-card reveal">
+            <div class="edu-top">
+              <span class="project-type">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+                Bootcamp Certification
+              </span>
+              <span class="date-badge">Dec 2023</span>
+            </div>
+            <h3 class="edu-title">Full Stack Web Developer (.NET) — LTUC ASAC</h3>
+            <p class="edu-org">Abdul Aziz Al Ghurair School of Advanced Computing (Code Fellows)</p>
+            <ul class="bullet-list compact">
+              <li>696 accredited hours + 180-hour PBL .NET internship building full-stack apps and 12 RESTful APIs with C#, .NET Core, ASP.NET MVC, EF Core, SQL Server, and PostgreSQL.</li>
+              <li>Developed responsive frontends with HTML5, CSS3, Bootstrap, JavaScript, and ReactJS.</li>
+              <li>Applied SOLID principles, 80+ xUnit tests (90% code coverage), ASP.NET Identity, and cloud deployments on Azure, Railway, and Netlify.</li>
+            </ul>
+            <div class="card-footer-link">
+              <a
+                href="https://www.linkedin.com/in/abdelrahmanshaheen/overlay/Certifications/788622631/treasury/?profileId=ACoAAD-TR5MBQII1PVUls8-lgzmDqWPE1tA75B8"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                View Credential
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section class="section" id="recommendations">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <p class="section-eyebrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              Endorsements
+            </p>
+            <h2 class="section-title">Peer &amp; Manager Recommendations</h2>
+            <p class="section-lead">
+              Highlights from 17 LinkedIn recommendations by Engineering Managers, Scrum Masters, and Senior Developers.
+            </p>
+          </div>
+          <a
+            href="https://www.linkedin.com/in/abdelrahmanshaheen/details/recommendations/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            <i class="devicon-linkedin-plain colored" aria-hidden="true"></i>
+            Read all 17 on LinkedIn
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="recommendations-grid">
+          <figure class="card quote-card reveal">
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+            </svg>
+            <blockquote class="quote-text">
+              "I have managed Abdelrahman for around two years, and during this time he consistently demonstrated
+              strong technical skills, ownership, and a positive attitude toward every challenge. His teamwork,
+              reliability, and commitment made him a key member of our team."
+            </blockquote>
+            <figcaption class="quote-author">
+              <span class="author-avatar" aria-hidden="true">SM</span>
+              <div>
+                <div class="author-name">Salwa Mohammad, PMP&reg;</div>
+                <div class="author-role">Development Manager · INCUBE FZCO</div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="card quote-card reveal">
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+            </svg>
+            <blockquote class="quote-text">
+              "What I liked most is that he understood the business, not just the code. His estimates were
+              realistic, he picked up new projects quickly, worked closely with testers, and other developers
+              often turned to him for help."
+            </blockquote>
+            <figcaption class="quote-author">
+              <span class="author-avatar" aria-hidden="true">NA</span>
+              <div>
+                <div class="author-name">Nawal Ahmad</div>
+                <div class="author-role">Senior Scrum Master · Optimum Partners</div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="card quote-card reveal">
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+            </svg>
+            <blockquote class="quote-text">
+              "Abdelrahman is a top-tier Full-Stack Developer with outstanding Angular skills. He has a fantastic
+              ability to build fast, intuitive frontends while maintaining robust backend systems, always focused
+              on clean, maintainable code."
+            </blockquote>
+            <figcaption class="quote-author">
+              <span class="author-avatar" aria-hidden="true">IA</span>
+              <div>
+                <div class="author-name">Ibrahim Alnimrawi</div>
+                <div class="author-role">Senior Software Engineer · Optimum Partners</div>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="card quote-card reveal">
+            <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+            </svg>
+            <blockquote class="quote-text">
+              "His strong expertise in .NET Core, Angular, and clean architecture consistently shows in the
+              high-quality solutions he delivers. Abdelrahman is reliable, collaborative, and always willing to
+              help the team."
+            </blockquote>
+            <figcaption class="quote-author">
+              <span class="author-avatar" aria-hidden="true">ET</span>
+              <div>
+                <div class="author-name">Emran Taqash</div>
+                <div class="author-role">Senior Full-Stack Developer · INCUBE FZCO</div>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="section-eyebrow center">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            Let's Connect
+          </p>
+          <h2 class="section-title">Open to Great Engineering Opportunities</h2>
+          <p class="contact-lead">
+            Looking for a Full-Stack .NET &amp; Angular engineer or want to collaborate on a scalable web platform?
+            Reach out via email or LinkedIn—full CV available upon request.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:a.shaheen20001@gmail.com" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              a.shaheen20001@gmail.com
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="a.shaheen20001@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              Copy Email
+            </button>
+          </div>
+
+          <div class="contact-meta">
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Amman, Jordan
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+              Arabic (Native) &amp; English (Professional)
+            </span>
+            <a href="https://www.linkedin.com/in/abdelrahmanshaheen/" target="_blank" rel="noopener noreferrer" class="meta-chip">
+              <i class="devicon-linkedin-plain colored" aria-hidden="true"></i>
+              LinkedIn
+            </a>
+            <a href="https://github.com/abdarahman-shaheen" target="_blank" rel="noopener noreferrer" class="meta-chip">
+              <i class="devicon-github-original" aria-hidden="true"></i>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Abdelrahman Shaheen. Built with clean HTML, CSS &amp; JS.</p>
+      <a href="#top" class="back-to-top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+        Back to top
+      </a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
